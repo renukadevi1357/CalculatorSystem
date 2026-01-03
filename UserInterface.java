@@ -1,0 +1,15 @@
+public interface UserInterface {
+    public int getNum1() ;
+    public void setNum1(int num1);
+    public int getNum2();
+    public void setNum2(int num2);
+    public int getNum3();
+    public void setNum3(int num3);
+    public String getCalculatorType();
+    public void setCalculatorType(String calculatorType);
+    public AdderInterface getAdd();
+    public void setAdd(AdderInterface add);
+    public MultiplierInterface getMulti();
+    public void setMulti(MultiplierInterface multi);
+
+}

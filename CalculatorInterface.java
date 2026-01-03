@@ -1,0 +1,12 @@
+public interface CalculatorInterface {
+    public int getCalculatorId();
+    public void setCalculatorId(int calculatorId) ;
+    public int getResult();
+    public void setResult(int result);
+    public UserInterface getUser();
+    public void setUser(UserInterface user);
+    public int calculate(int a);
+    public int calculate(int a,int b );
+    public int calculate(int a,int b,int c);
+
+}
