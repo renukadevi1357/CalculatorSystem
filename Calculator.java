@@ -19,7 +19,6 @@ public class Calculator implements CalculatorInterface{
         this.result = result;
     }
 
-
     public UserInterface getUser() {
         return user;
     }
@@ -27,6 +26,7 @@ public class Calculator implements CalculatorInterface{
     public void setUser(UserInterface user) {
         this.user = user;
     }
+    //overload
     public int calculate(int a){
         return a+a;
 
@@ -36,6 +36,9 @@ public class Calculator implements CalculatorInterface{
     }
     public int calculate(int a,int b,int c){
         return a+b+c;
+    }
+    public int compute() {
+        return user.getNum1() + user.getNum2();
     }
 
 }
